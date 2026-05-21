@@ -1,0 +1,26 @@
+{
+  "left_home_m": [0.21805, 0.410, 0.13488],
+  "right_home_m": [0.21805, -0.410, 0.13488],
+  "blocks": [
+    {
+      "name": "A",
+      "lower_left_cm": [-35.0, 30.0],
+      "size_cm": 3.0
+    },
+    {
+      "name": "B",
+      "lower_left_cm": [15.0, 30.0],
+      "size_cm": 3.0
+    },
+    {
+      "name": "C",
+      "lower_left_cm": [-20.0, 65.0],
+      "size_cm": 3.0
+    },
+    {
+      "name": "D",
+      "lower_left_cm": [10.0, 60.0],
+      "size_cm": 3.0
+    }
+  ]
+}

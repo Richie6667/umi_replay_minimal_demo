@@ -1,0 +1,24 @@
+# Local alternate Git directory used in this workspace.
+.git_repo/
+
+# Python cache and local environments.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Raw experiment data and generated replay artifacts.
+map_results/
+umi/out/
+*.db3
+*.mcap
+*.bag
+*.mp4
+*.zip
+
+# Local editor and OS noise.
+.DS_Store
+.idea/
+.vscode/
